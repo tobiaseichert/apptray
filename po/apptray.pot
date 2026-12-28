@@ -17,39 +17,39 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/extension.ts:110 src/extension.ts:125
+#: src/extension.ts:110 src/extension.ts:130
 msgid "Background Apps"
 msgstr ""
 
-#: src/extension.ts:129
+#: src/extension.ts:134
 msgid "Settings"
 msgstr ""
 
-#: src/extension.ts:276
+#: src/extension.ts:285
 msgid "No tray menu available."
 msgstr ""
 
-#: src/extension.ts:298
+#: src/extension.ts:307
 msgid "Loading…"
 msgstr ""
 
-#: src/extension.ts:387 src/prefs.ts:341
+#: src/extension.ts:396 src/prefs.ts:341
 msgid "All apps are on the panel"
 msgstr ""
 
-#: src/extension.ts:387 src/prefs.ts:340
+#: src/extension.ts:396 src/prefs.ts:340
 msgid "No background apps"
 msgstr ""
 
-#: src/extension.ts:422
+#: src/extension.ts:431
 msgid "App Tray"
 msgstr ""
 
-#: src/extension.ts:422
+#: src/extension.ts:431
 msgid "The app could not be opened."
 msgstr ""
 
-#: src/extension.ts:508
+#: src/extension.ts:517
 msgid "No actions available"
 msgstr ""
 

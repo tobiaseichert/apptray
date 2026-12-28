@@ -630,6 +630,20 @@ async function run() {
             'Re-enable did not restore the empty tray');
         assert(!proxy.get_cached_property('Apps').n_children(), 'Stale preferences snapshot');
     }
+
+    // At logout, Shell destroys the panel without disabling extensions while
+    // apps are still disappearing from the bus.
+    const {tray: last} = extension;
+    let updates = 0;
+    const list = extension.list;
+    extension.list = () => updates++;
+    last.changed();
+    extension.button.destroy();
+    last.changed();
+    await wait(100);
+    assert(!updates && !extension.pending.size, 'Update ran after the panel was destroyed');
+    extension.list = list;
+    extension.disable();
     console.log('APPTRAY DONE');
 }
 

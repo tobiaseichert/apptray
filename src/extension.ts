@@ -112,6 +112,11 @@ export default class AppTray extends Extension {
                 gicon: symbolic(this.dir, 'apptray'),
                 style_class: 'system-status-icon',
             }));
+            // At logout, Shell destroys the panel without calling disable().
+            button.connect('destroy', () => {
+                this.button = undefined;
+                this.cancelPending();
+            });
             // Other panel extensions can temporarily detach Quick Settings.
             const controls = Main.panel.statusArea.quickSettings?.container;
             const index = controls?.get_parent()?.get_children().indexOf(controls) ?? 0;
@@ -148,7 +153,7 @@ export default class AppTray extends Extension {
     }
 
     private queueUpdate() {
-        if (this.updateQueued)
+        if (this.updateQueued || !this.button)
             return;
         this.updateQueued = true;
         this.defer(() => {
@@ -164,6 +169,13 @@ export default class AppTray extends Extension {
             return GLib.SOURCE_REMOVE;
         });
         this.pending.add(source);
+    }
+
+    private cancelPending() {
+        for (const source of this.pending)
+            GLib.source_remove(source);
+        this.pending.clear();
+        this.updateQueued = false;
     }
 
     override disable() {
@@ -184,10 +196,7 @@ export default class AppTray extends Extension {
         this.button?.destroy();
         this.button = undefined;
         // Destroying an open menu queues more work, so clear this last.
-        for (const source of this.pending)
-            GLib.source_remove(source);
-        this.pending.clear();
-        this.updateQueued = false;
+        this.cancelPending();
         this.views.clear();
         this.empty = undefined;
     }
