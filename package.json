@@ -1,12 +1,12 @@
 {
   "name": "apptray",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "private": true,
   "license": "GPL-2.0-or-later",
   "scripts": {
     "build": "bash scripts/build.sh",
-    "pot": "xgettext --language=TypeScript --from-code=UTF-8 --keyword=_ --add-comments=Translators: --package-name=appTRAY --package-version=1.0 --copyright-holder='Tobias Eichert' --output=po/apptray.pot src/extension.ts src/prefs.ts",
+    "pot": "xgettext --language=TypeScript --from-code=UTF-8 --keyword=_ --add-comments=Translators: --package-name=appTRAY --package-version=1.0.1 --copyright-holder='Tobias Eichert' --output=po/apptray.pot src/extension.ts src/prefs.ts",
     "typecheck": "tsc --noEmit",
     "lint": "bash scripts/lint.sh",
     "test": "npm run build && gjs -m tests/placement.js && bash tests/run-headless.sh",

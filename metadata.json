@@ -5,5 +5,5 @@
   "shell-version": ["51"],
   "gettext-domain": "apptray@apptray",
   "settings-schema": "org.gnome.shell.extensions.apptray",
-  "version-name": "1.0"
+  "version-name": "1.0.1"
 }
