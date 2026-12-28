@@ -1,0 +1,14 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.apptray" path="/org/gnome/shell/extensions/apptray/">
+    <key name="outside" type="as">
+      <default>[]</default>
+      <summary>Apps displayed directly on the panel, in left-to-right order</summary>
+      <description>Retain the positions of closed apps until they are moved back into the tray.</description>
+    </key>
+    <key name="inside" type="as">
+      <default>[]</default>
+      <summary>Apps arranged by hand in the tray menu, from top to bottom</summary>
+      <description>Apps missing from this list follow in alphabetical order.</description>
+    </key>
+  </schema>
+</schemalist>

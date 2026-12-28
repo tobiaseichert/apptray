@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+/dist/
+*.shell-extension.zip
+gschemas.compiled
+*.mo
+*.tsbuildinfo
+
+# Local test and tool output
+coverage/
+.eslintcache
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+
+# Editors and desktop metadata
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db

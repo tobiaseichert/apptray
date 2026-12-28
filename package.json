@@ -1,0 +1,21 @@
+{
+  "name": "apptray",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "pot": "xgettext --language=TypeScript --from-code=UTF-8 --keyword=_ --add-comments=Translators: --package-name=appTRAY --package-version=0.1 --copyright-holder='Tobias Eichert' --output=po/apptray.pot src/extension.ts src/prefs.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "bash scripts/lint.sh",
+    "test": "npm run build && gjs -m tests/placement.js && bash tests/run-headless.sh",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "pack": "npm run build && gnome-extensions pack dist --force --schema=schemas/org.gnome.shell.extensions.apptray.gschema.xml --extra-source=placement.js --extra-source=icons --extra-source=locale --extra-source=tray.js --extra-source=windows.js --extra-source=apps.js --extra-source=LICENSE",
+    "deploy": "npm run pack && gnome-extensions install --force apptray@apptray.shell-extension.zip"
+  },
+  "devDependencies": {
+    "@girs/gnome-shell": "^51.0.1",
+    "typescript": "^7.0.2"
+  }
+}

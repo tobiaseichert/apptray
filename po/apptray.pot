@@ -1,0 +1,124 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Tobias Eichert
+# This file is distributed under the same license as the appTRAY package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: appTRAY 0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 14:07+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/extension.ts:110 src/extension.ts:125
+msgid "Background Apps"
+msgstr ""
+
+#: src/extension.ts:129
+msgid "Settings"
+msgstr ""
+
+#: src/extension.ts:276
+msgid "No tray menu available."
+msgstr ""
+
+#: src/extension.ts:298
+msgid "Loading…"
+msgstr ""
+
+#: src/extension.ts:387 src/prefs.ts:341
+msgid "All apps are on the panel"
+msgstr ""
+
+#: src/extension.ts:387 src/prefs.ts:340
+msgid "No background apps"
+msgstr ""
+
+#: src/extension.ts:422
+msgid "App Tray"
+msgstr ""
+
+#: src/extension.ts:422
+msgid "The app could not be opened."
+msgstr ""
+
+#: src/extension.ts:508
+msgid "No actions available"
+msgstr ""
+
+#. Translators: %s is the application name.
+#: src/prefs.ts:73
+#, javascript-format
+msgid "%s Menu"
+msgstr ""
+
+#: src/prefs.ts:104
+msgid "App Placement"
+msgstr ""
+
+#: src/prefs.ts:108
+msgid "Panel"
+msgstr ""
+
+#: src/prefs.ts:109
+msgid "Give your favourite apps their own icons on the top bar"
+msgstr ""
+
+#: src/prefs.ts:112
+msgid "Tray Menu"
+msgstr ""
+
+#: src/prefs.ts:113
+msgid "Keep your top bar tidy by grouping apps in the tray menu"
+msgstr ""
+
+#: src/prefs.ts:119
+msgid "Drag apps or use Alt + ↑ and Alt + ↓ to arrange both lists"
+msgstr ""
+
+#: src/prefs.ts:126
+msgid "Reset Layout"
+msgstr ""
+
+#: src/prefs.ts:201
+msgid "Layout reset"
+msgstr ""
+
+#: src/prefs.ts:201
+msgid "Undo"
+msgstr ""
+
+#: src/prefs.ts:327
+msgid "Move Up"
+msgstr ""
+
+#: src/prefs.ts:328
+msgid "Move Down"
+msgstr ""
+
+#: src/prefs.ts:329
+msgid "Move to Tray Menu"
+msgstr ""
+
+#: src/prefs.ts:329
+msgid "Move to Panel"
+msgstr ""
+
+#: src/prefs.ts:339
+msgid "Drag apps here"
+msgstr ""
+
+#: src/prefs.ts:339
+msgid "No apps on the panel"
+msgstr ""
+
+#: src/prefs.ts:340
+msgid "Enable appTRAY to see running apps"
+msgstr ""

@@ -1,0 +1,9 @@
+{
+  "uuid": "apptray@apptray",
+  "name": "appTRAY",
+  "description": "Open background apps and their tray menus from one monochrome panel button.",
+  "shell-version": ["51"],
+  "gettext-domain": "apptray@apptray",
+  "settings-schema": "org.gnome.shell.extensions.apptray",
+  "version-name": "0.1"
+}

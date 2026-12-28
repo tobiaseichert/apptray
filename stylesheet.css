@@ -1,0 +1,24 @@
+.apptray-list {
+    max-height: 28em;
+}
+.apptray-list .popup-menu-item {
+    transition-duration: 0ms;
+}
+.apptray-list .popup-menu-item StLabel {
+    max-width: 22em;
+}
+.apptray-list .apptray-heading {
+    font-weight: bold;
+    font-size: 0.9em;
+}
+.apptray-list .apptray-icon {
+    icon-size: 18px;
+}
+#panel .apptray-panel .apptray-panel-app {
+    padding: 0 7px;
+    transition-duration: 0ms;
+}
+#panel .apptray-panel .apptray-panel-app .system-status-icon {
+    margin: 0;
+    padding: 0;
+}
